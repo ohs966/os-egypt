@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/0n_nc3phjvev3.css","style"]
+:HL["/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/84ee80ef403ec7a4-s.p.34vrj7u2gaa_j.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2zyqwx8nahfop.css","style"]
+:HL["/_next/static/chunks/3ds-q18lshqan.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"jetfoil","s":[]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":"experiences","h":131168,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ru","s":[]},"h":196720,"c":"$Q2"}]]
+0:{"b":"tXqHZxqBGs2-NMpBqeac7","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
